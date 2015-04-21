@@ -5,10 +5,12 @@ Overall intent is to have an interactive feature where you can click on a bar in
 1 Add a second x axis at the top, which would let us represent time.  That is working, although I would like the path to be minimized.  
 
 2 Add circles indicating the values for that quarter, colored according to the city. Originally had 5px, too big; switched to 2 px, too small but good enough for now.  Circles change to grey and also have tooltip. Done.
-#####Incomplete
-3 Create line between circles so as to show trend over time.  Not working yet.
 
-4 Created a class of hidden with goal to use classed function to hide/unhide based on click. Not working yet.
+3 PtSat automatically has a y max of 300. Done. 
+#####Incomplete
+1 Create line between circles so as to show trend over time.  Not working yet.
+
+2 Created a class of hidden with goal to use classed function to hide/unhide based on click. Not working yet.
 
 #####Other ideas
 * Auto create the y axis title.  Thinking we could have that in the json file for each line (data point) and then point it to the first value ie d.measuremeans[0]
