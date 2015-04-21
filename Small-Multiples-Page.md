@@ -9,6 +9,7 @@ Overall intent is to have an interactive feature where you can click on a bar in
 3 PtSat automatically has a y max of 300. Done. 
 #####Incomplete
 1 Create line between circles so as to show trend over time.  Not working yet.
+*Looks like we need to create a way to iterate over the cities.  Tried looking at re-nesting it...no luck. Don't think this is the right way. 
 
 2 Created a class of hidden with goal to use classed function to hide/unhide based on click. Not working yet.
 
